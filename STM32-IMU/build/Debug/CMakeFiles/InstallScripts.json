@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/build/Debug/cmake_install.cmake",
+		"C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/build/Debug/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

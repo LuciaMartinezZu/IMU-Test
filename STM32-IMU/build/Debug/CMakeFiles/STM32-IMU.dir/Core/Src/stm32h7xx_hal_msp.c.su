@@ -1,0 +1,5 @@
+C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/Core/Src/stm32h7xx_hal_msp.c:62:6:HAL_MspInit	16	static
+C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/Core/Src/stm32h7xx_hal_msp.c:84:6:HAL_I2C_MspInit	248	static
+C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/Core/Src/stm32h7xx_hal_msp.c:163:6:HAL_I2C_MspDeInit	16	static
+C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/Core/Src/stm32h7xx_hal_msp.c:214:6:HAL_SPI_MspInit	240	static
+C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/Core/Src/stm32h7xx_hal_msp.c:263:6:HAL_SPI_MspDeInit	16	static

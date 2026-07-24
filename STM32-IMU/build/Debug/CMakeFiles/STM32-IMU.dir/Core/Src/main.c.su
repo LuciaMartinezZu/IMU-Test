@@ -1,0 +1,9 @@
+C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/Core/Src/main.c:72:13:serial_print	24	static
+C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/Core/Src/main.c:87:5:main	216	static
+C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/Core/Src/main.c:199:6:SystemClock_Config	120	static
+C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/Core/Src/main.c:260:13:MX_I2C1_Init	8	static
+C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/Core/Src/main.c:308:13:MX_I2C3_Init	8	static
+C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/Core/Src/main.c:356:13:MX_SPI1_Init	8	static
+C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/Core/Src/main.c:404:13:MX_GPIO_Init	48	static
+C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/Core/Src/main.c:465:6:MPU_Config	24	static
+C:/Users/lucia/Documents/2026/NEXUS/STM32-IMU/STM32-IMU/Core/Src/main.c:496:6:Error_Handler	4	static,ignoring_inline_asm
